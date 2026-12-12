@@ -1,5 +1,3 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
-
 # dependencies
 /node_modules
 /.pnp
@@ -20,21 +18,29 @@
 # production
 /build
 
+# vercel
+/.vercel
+
 # misc
 .DS_Store
 *.pem
-
-# debug
+*.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# env files (can opt-in for committing if needed)
-.env*
+# env files (keep .env.example)
+.env
+.env.*
+!.env.example
 
-# vercel
-.vercel
+# backups & local IDE/tool caches
+*-backup/
+/tmp/
+.vscode/
+.idea/
+.gemini/
 
 # typescript
 *.tsbuildinfo
@@ -42,3 +48,4 @@ next-env.d.ts
 
 # Locked root video copy (served from /public/flameless-feast-intro.mp4)
 /flameless-feast-intro.mp4
+/flameless-feast-intro-mobile.mp4
