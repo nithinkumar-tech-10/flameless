@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Locked root video copy (served from /public/flameless-feast-intro.mp4)
+/flameless-feast-intro.mp4
