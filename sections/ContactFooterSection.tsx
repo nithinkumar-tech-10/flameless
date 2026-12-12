@@ -52,27 +52,16 @@ export function ContactFooterSection() {
             </div>
 
             <div className="grid grid-cols-1 gap-5 md:grid-cols-3 lg:col-span-8">
-              {/* Convenor & Patron */}
+              {/* Patron & Convenor */}
               <div className="flex flex-col justify-between gap-4 rounded-2xl border border-champagne/25 bg-cream/5 p-6 shadow-glass-glow backdrop-blur-md transition-all duration-300 hover:border-jade/60 hover:shadow-jade-glow">
                 <div className="flex items-center justify-between">
                   <span className="font-heading text-xs font-bold tracking-[0.2em] text-champagne">
-                    CONVENOR &amp; PATRON
+                    PATRON &amp; CONVENOR
                   </span>
                   <ShieldCheck className="h-4 w-4 text-champagne" />
                 </div>
                 <div className="space-y-4">
                   <div>
-                    <p className="text-[11px] tracking-wider text-champagne uppercase">
-                      {EVENT_DATA.leadership.convenor.title}
-                    </p>
-                    <p className="font-heading text-xl font-bold text-cream">
-                      {EVENT_DATA.leadership.convenor.name}
-                    </p>
-                    <p className="text-xs text-cream/65">
-                      {EVENT_DATA.leadership.convenor.role}
-                    </p>
-                  </div>
-                  <div className="border-t border-champagne/15 pt-3">
                     <p className="text-[11px] tracking-wider text-champagne uppercase">
                       {EVENT_DATA.leadership.patron.title}
                     </p>
@@ -81,6 +70,17 @@ export function ContactFooterSection() {
                     </p>
                     <p className="text-xs text-cream/65">
                       {EVENT_DATA.leadership.patron.role}
+                    </p>
+                  </div>
+                  <div className="border-t border-champagne/15 pt-3">
+                    <p className="text-[11px] tracking-wider text-champagne uppercase">
+                      {EVENT_DATA.leadership.convenor.title}
+                    </p>
+                    <p className="font-heading text-xl font-bold text-cream">
+                      {EVENT_DATA.leadership.convenor.name}
+                    </p>
+                    <p className="text-xs text-cream/65">
+                      {EVENT_DATA.leadership.convenor.role}
                     </p>
                   </div>
                 </div>

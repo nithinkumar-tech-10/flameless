@@ -262,15 +262,15 @@ export const EVENT_DATA = {
   ] as FaqItem[],
 
   leadership: {
-    convenor: {
-      title: "Convenor",
-      name: "Dr. Sumitha C",
-      role: "HOD-CS&E, GMIT",
-    },
     patron: {
       title: "Patron",
       name: "Dr. Chandan B R",
       role: "Principal, GMIT",
+    },
+    convenor: {
+      title: "Convenor",
+      name: "Dr. Sumitha C",
+      role: "HOD-CS&E, GMIT",
     },
   },
 
